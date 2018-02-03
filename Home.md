@@ -5,7 +5,7 @@
 ## Требования  
 Для использования программы:  
 На вашем ПК под управлением ОС Windows должно быть установлено следующее ПО:  
-* Java SE Runtime Environment 8  
+* [Java SE Runtime Environment 8](https://www.java.com/ru)  
   
 Помимо этого:  
 * На android-устройстве должен быть включен режим отладки.  
